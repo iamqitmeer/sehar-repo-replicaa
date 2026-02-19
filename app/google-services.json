@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "603835735496",
+    "project_id": "snapquest2026",
+    "storage_bucket": "snapquest2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:603835735496:android:4c7c9a857205c95021f4fd",
+        "android_client_info": {
+          "package_name": "com.example.version"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmTctn0wwWAtKIgQ0lIoTD24pJEKX8Fkc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
