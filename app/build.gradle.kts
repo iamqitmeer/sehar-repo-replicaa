@@ -51,7 +51,12 @@ dependencies {
     implementation(libs.androidx.compose.ui.graphics)
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.compose.material3)
-    implementation(libs.firebase.auth)
+    
+    // Firebase BOM - version management ke liye
+    implementation(platform(libs.firebase.bom))
+    // Firebase dependencies (BOM automatically version manage karega)
+    // Note: firebase-core deprecated hai, automatically included hota hai
+    implementation("com.google.firebase:firebase-auth")
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)

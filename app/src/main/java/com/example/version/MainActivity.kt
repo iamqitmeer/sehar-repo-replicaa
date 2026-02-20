@@ -1,6 +1,7 @@
 package com.example.version
 
 import android.os.Bundle
+import android.util.Log
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -14,10 +15,24 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.version.ui.theme.VersionTheme
+import com.google.firebase.FirebaseApp
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        
+        // Firebase initialization check
+        try {
+            if (FirebaseApp.getApps(this).isEmpty()) {
+                Log.e("Firebase", "Firebase not initialized! Check google-services.json")
+            } else {
+                Log.d("Firebase", "Firebase initialized successfully")
+                Log.d("Firebase", "Firebase App Name: ${FirebaseApp.getInstance().name}")
+            }
+        } catch (e: Exception) {
+            Log.e("Firebase", "Firebase initialization error: ${e.message}", e)
+        }
+        
         enableEdgeToEdge()
         setContent {
             VersionTheme {
